@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Chart: Pull the `cluster` dependency from `oci://gsoci.azurecr.io/charts/giantswarm` instead of the HTTP `cluster-catalog`.
 - Reference control plane data disks by `/dev/disk/azure/data/by-lun/<lun>` instead of `/dev/disk/azure/scsi1/lun<lun>`, so that control plane nodes also find their etcd, containerd, and kubelet disks on VM sizes with an NVMe disk controller, such as the v6 sizes.
 
 ### Removed
