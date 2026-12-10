@@ -397,7 +397,7 @@
                             "diskSetup": {
                                 "filesystems": [
                                     {
-                                        "device": "/dev/disk/azure/scsi1/lun0",
+                                        "device": "/dev/disk/azure/data/by-lun/0",
                                         "extraOpts": [
                                             "-E",
                                             "lazy_itable_init=1,lazy_journal_init=1"
@@ -407,7 +407,7 @@
                                         "overwrite": false
                                     },
                                     {
-                                        "device": "/dev/disk/azure/scsi1/lun1",
+                                        "device": "/dev/disk/azure/data/by-lun/1",
                                         "extraOpts": [
                                             "-E",
                                             "lazy_itable_init=1,lazy_journal_init=1"
@@ -417,7 +417,7 @@
                                         "overwrite": false
                                     },
                                     {
-                                        "device": "/dev/disk/azure/scsi1/lun2",
+                                        "device": "/dev/disk/azure/data/by-lun/2",
                                         "extraOpts": [
                                             "-E",
                                             "lazy_itable_init=1,lazy_journal_init=1"
@@ -447,7 +447,7 @@
                                         "storage": {
                                             "disks": [
                                                 {
-                                                    "device": "/dev/disk/azure/scsi1/lun0",
+                                                    "device": "/dev/disk/azure/data/by-lun/0",
                                                     "partitions": [
                                                         {
                                                             "number": 1
@@ -2186,11 +2186,6 @@
                             "type": "string",
                             "title": "Teleport proxy address",
                             "default": "teleport.giantswarm.io:443"
-                        },
-                        "version": {
-                            "type": "string",
-                            "title": "Teleport version",
-                            "default": "14.1.3"
                         }
                     }
                 }

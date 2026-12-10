@@ -87,21 +87,21 @@ cluster:
             cloudConfig: /etc/kubernetes/azure.json
         diskSetup:
           filesystems:
-            - device: /dev/disk/azure/scsi1/lun0
+            - device: /dev/disk/azure/data/by-lun/0
               extraOpts:
                 - -E
                 - lazy_itable_init=1,lazy_journal_init=1
               filesystem: ext4
               label: etcd_disk
               overwrite: false
-            - device: /dev/disk/azure/scsi1/lun1
+            - device: /dev/disk/azure/data/by-lun/1
               extraOpts:
                 - -E
                 - lazy_itable_init=1,lazy_journal_init=1
               filesystem: ext4
               label: containerd_disk
               overwrite: false
-            - device: /dev/disk/azure/scsi1/lun2
+            - device: /dev/disk/azure/data/by-lun/2
               extraOpts:
                 - -E
                 - lazy_itable_init=1,lazy_journal_init=1
@@ -121,7 +121,7 @@ cluster:
             additionalConfig:
               storage:
                 disks:
-                  - device: /dev/disk/azure/scsi1/lun0
+                  - device: /dev/disk/azure/data/by-lun/0
                     partitions:
                       - number: 1
         mounts:
@@ -332,4 +332,3 @@ internal:
   teleport:
     enabled: true
     proxyAddr: teleport.giantswarm.io:443
-    version: 14.1.3
