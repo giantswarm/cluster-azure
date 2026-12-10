@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [10.7.1] - 2026-12-10
+
 ### Changed
 
 - Chart: Pull the `cluster` dependency from `oci://gsoci.azurecr.io/charts/giantswarm` instead of the HTTP `cluster-catalog`.
@@ -1073,7 +1075,8 @@ rm catalog.yaml
 
 ## [0.0.1] - 2022-11-22
 
-[Unreleased]: https://github.com/giantswarm/cluster-azure/compare/v10.7.0...HEAD
+[Unreleased]: https://github.com/giantswarm/cluster-azure/compare/v10.7.1...HEAD
+[10.7.1]: https://github.com/giantswarm/cluster-azure/compare/v10.7.0...v10.7.1
 [10.7.0]: https://github.com/giantswarm/cluster-azure/compare/v10.6.0...v10.7.0
 [10.6.0]: https://github.com/giantswarm/cluster-azure/compare/v10.5.0...v10.6.0
 [10.5.0]: https://github.com/giantswarm/cluster-azure/compare/v10.4.0...v10.5.0
