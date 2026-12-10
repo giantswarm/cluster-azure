@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Reference control plane data disks by `/dev/disk/azure/data/by-lun/<lun>` instead of `/dev/disk/azure/scsi1/lun<lun>`, so that control plane nodes also find their etcd, containerd, and kubelet disks on VM sizes with an NVMe disk controller, such as the v6 sizes. The new links come from the `azure-vm-utils` udev rules, which Flatcar ships since 4152.2.3, and exist for SCSI disks as well. Since the `KubeadmControlPlane` spec changes, control plane nodes are rolled.
+- Reference control plane data disks by `/dev/disk/azure/data/by-lun/<lun>` instead of `/dev/disk/azure/scsi1/lun<lun>`, so that control plane nodes also find their etcd, containerd, and kubelet disks on VM sizes with an NVMe disk controller, such as the v6 sizes.
 
 ### Removed
 
